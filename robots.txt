@@ -1,0 +1,7 @@
+# MY STYLE – Crawler-Hinweise
+# [PLATZHALTER] Domain in Sitemap-URL durch die echte Website ersetzen.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.beispiel-my-style.de/sitemap.xml
