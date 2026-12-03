@@ -1,0 +1,20 @@
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <img src="images/logo.png"
+           alt="MY STYLE – Damenmode im Großhandel"
+           height="52">
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+      <a href="index.html"{% if page.nav == 'start' %} aria-current="page"{% endif %}>Start</a>
+      <a href="kollektion.html"{% if page.nav == 'kollektion' %} aria-current="page"{% endif %}>Kollektion</a>
+      <a href="ueber-uns.html"{% if page.nav == 'ueber-uns' %} aria-current="page"{% endif %}>Über uns</a>
+      <a href="kontakt.html"{% if page.nav == 'kontakt' %} aria-current="page"{% endif %}>Kontakt</a>
+    </nav>
+    <button class="cart-toggle" type="button" data-open-cart aria-controls="inquiry-drawer">
+      Anfrageliste <span class="badge" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
