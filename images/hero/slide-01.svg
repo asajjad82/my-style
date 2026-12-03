@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Italienische Damenmode">
+  <rect width="1600" height="900" fill="#EDE6DC"/>
+  <rect x="80" y="80" width="1440" height="740" fill="none" stroke="#3B2F2A" stroke-width="1.5" opacity="0.55"/>
+  <line x1="120" y1="450" x2="1480" y2="450" stroke="#3B2F2A" stroke-width="0.6" opacity="0.35"/>
+  <text x="800" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="10" fill="#3B2F2A">MY STYLE</text>
+  <text x="800" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="56" fill="#3B2F2A">Italienische Damenmode</text>
+  <text x="800" y="530" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" letter-spacing="3" fill="#3B2F2A" opacity="0.85">GROSSHANDEL FUR BOUTIQUEN</text>
+  <text x="800" y="800" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#3B2F2A" opacity="0.5">Platzhalterbild – ersetzen durch echtes Foto (JPG/WebP)</text>
+</svg>

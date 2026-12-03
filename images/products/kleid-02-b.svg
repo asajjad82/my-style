@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Midi-Kleid Milano">
+  <rect width="800" height="1000" fill="#C9C1B4"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#2C2420" stroke-width="1" opacity="0.18"/>
+  <g fill="#3B332E" opacity="0.88">
+    <ellipse cx="400" cy="210" rx="72" ry="86"/>
+    <path d="M310 300 C310 300 280 360 270 520 L310 880 L490 880 L530 520 C520 360 490 300 490 300 C460 340 340 340 310 300 Z"/>
+  </g>
+  <text x="400" y="930" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2C2420">Midi-Kleid Milano</text>
+  <text x="400" y="962" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" letter-spacing="2" fill="#2C2420" opacity="0.6">MS-1002 Detail · Platzhalter</text>
+</svg>

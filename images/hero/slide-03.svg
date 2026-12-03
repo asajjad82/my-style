@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="B2B Showroom">
+  <rect width="1600" height="900" fill="#8C4A32"/>
+  <rect x="80" y="80" width="1440" height="740" fill="none" stroke="#F4EDE3" stroke-width="1.5" opacity="0.55"/>
+  <line x1="120" y1="450" x2="1480" y2="450" stroke="#F4EDE3" stroke-width="0.6" opacity="0.35"/>
+  <text x="800" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="10" fill="#F4EDE3">MY STYLE</text>
+  <text x="800" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="56" fill="#F4EDE3">B2B Showroom</text>
+  <text x="800" y="530" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" letter-spacing="3" fill="#F4EDE3" opacity="0.85">PERSÖNLICHE BERATUNG  KEINE ONLINE-ZAHLUNG</text>
+  <text x="800" y="800" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#F4EDE3" opacity="0.5">Platzhalterbild – ersetzen durch echtes Foto (JPG/WebP)</text>
+</svg>
